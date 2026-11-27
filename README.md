@@ -339,3 +339,12 @@ RAGFlow flourishes via open-source collaboration. In this spirit, we embrace div
   <br />
   <sub>Code reviews powered by CodeRabbit</sub>
 </div>
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [infiniflow/ragflow](https://github.com/infiniflow/ragflow), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/infiniflow/ragflow
